@@ -1,5 +1,5 @@
 {
-  "bulk_checked_through": "2026-12-28",
+  "bulk_checked_through": "2026-12-29",
   "laws": {
     "105DF0000000337": {
       "law_num": "明治五年太政官布告第三百三十七号",
@@ -4989,7 +4989,7 @@
       "law_num": "昭和二十五年政令第二百四十五号",
       "law_type": "CabinetOrder",
       "promulgation_date": "1950-07-31",
-      "revision_id": "325CO0000000245_20261211_508CO0000000083",
+      "revision_id": "325CO0000000245_20261230_508CO0000000251",
       "title": "地方税法施行令"
     },
     "325CO0000000252": {
